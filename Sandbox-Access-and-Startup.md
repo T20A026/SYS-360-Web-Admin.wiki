@@ -25,4 +25,6 @@ Make sure to select the correct SSH keys for access
 
 Now you can download the corresponding key from the original Workbench page, by selecting Details > Show, and downloading the .PEM key
 
+Using this key you can ssh to the box from power shell with the "-i" flag to specify the key.
+
 
